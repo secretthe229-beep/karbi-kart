@@ -1,0 +1,68 @@
+
+<html>
+<head>
+  <title>Karbi Kart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🛒 Karbi Kart</h1>
+</header>
+
+<div class="product">
+  <img src="https://via.placeholder.com/150">
+  <<a href="product.html">
+  <h3>Mobile Phone</h3>
+</a>
+  <p>Price: ₹10,000</p>
+  <button onclick="addToCart()">Add to Cart</button>
+</div>
+
+<div class="coupon">
+  <h3>Apply Coupon</h3>
+  <input type="text" id="coupon" placeholder="Enter coupon">
+  a href="cart.html">
+  <button>Add to Cart</button>
+</a>
+  <p id="discount"></p>
+</div>
+
+<div class="upi">
+  <h3>UPI Payment</h3>
+  <p>Pay to: <b>karbikart@upi</b></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html><button onclick="addToCart()">Add to Cart</button><div class="product">
+  <a href="product.html">
+    <img src="https://via.placeholder.com/150">
+    <h3>Smart Watch</h3>
+  </a>
+  <p>Price: ₹2,999</p>
+  <a href="cart.html"><button>Add to Cart</button></a>
+</div>
+
+<div class="product">
+  <a href="product.html">
+    <img src="https://via.placeholder.com/150">
+    <h3>Bluetooth Speaker</h3>
+  </a>
+  <p>Price: ₹1,499</p>
+  <a href="cart.html"><button>Add to Cart</button></a>
+</div>
+
+<div class="product">
+  <a href="product.html">
+    <img src="https://via.placeholder.com/150">
+    <h3>Headphones</h3>
+  </a>
+  <p>Price: ₹1,999</p>
+  <a href="cart.html"><button>Add to Cart</button></a>
+</div><script>
+let products = JSON.parse(localStorage.getItem("products")) || [];
+let upi = localStorage.getItem("upi") || "karbikart@upi";
+
+document.querySelector(".upi b").innerText = upi;
+</script>

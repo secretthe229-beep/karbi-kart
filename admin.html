@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Karbi Kart Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>⚙️ Karbi Kart Admin Panel</h1>
+</header>
+
+<div class="product">
+  <h3>Add Product</h3>
+  <input id="pname" placeholder="Product name"><br><br>
+  <input id="pprice" placeholder="Price"><br><br>
+  <button onclick="addProduct()">Add Product</button>
+</div>
+
+<div class="product">
+  <h3>Coupon Control</h3>
+  <input id="couponCode" placeholder="Coupon code"><br><br>
+  <input id="discount" placeholder="Discount %"><br><br>
+  <button onclick="saveCoupon()">Save Coupon</button>
+</div>
+
+<div class="product">
+  <h3>UPI Control</h3>
+  <input id="upi" placeholder="Your UPI ID"><br><br>
+  <button onclick="saveUPI()">Save UPI</button>
+</div>
+
+<p id="msg"></p>
+
+<script>
+let products = [];
+
+function addProduct() {
+  let name = pname.value;
+  let price = pprice.value;
+  products.push({name, price});
+  localStorage.setItem("products", JSON.stringify(products));
+  msg.innerText = "Product added!";
+}
+
+function saveCoupon() {
+  localStorage.setItem("coupon", couponCode.value);
+  localStorage.setItem("discount", discount.value);
+  msg.innerText = "Coupon saved!";
+}
+
+function saveUPI() {
+  localStorage.setItem("upi", upi.value);
+  msg.innerText = "UPI saved!";
+}
+</script>
+
+</body>
+</html>
